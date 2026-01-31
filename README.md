@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi! My name is Sophearin and I'm interested in using data and analytics to improve operational decision-making.
 
 <!--
 **sophearinuth/sophearinuth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
